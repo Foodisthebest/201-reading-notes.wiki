@@ -17,8 +17,8 @@ How long does it usually take to use the System Restore tool in Windows?
 
 How do you start a System Restore from the command prompt?
 
--** rstrui.exe**
+- ** rstrui.exe**
 
 What options are available if System Restore did not fix the problem?
 
--
+- Options include: Using a different restore point, check Windows Services (services.msc), run the disk check utility, run SFC and DISM scans, disable your antivirus (temporarily), or perform (in safe mode) system restore.
