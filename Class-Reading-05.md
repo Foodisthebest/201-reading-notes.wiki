@@ -1,10 +1,12 @@
-Windows Command Line Tools
+# Windows Command Line Tools
+
 Below you will find some reading material, code samples, and some additional resources that support today’s topic and the upcoming lecture.
 
 Review the Submission Instructions for guidance on completing and submitting this assignment.
 
-Reading
-[Professor Messer: Microsoft Command Line Tools – CompTIA A+ 220-1002 – 1.4](https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/)
+**Reading**
+
+[Professor Messer: Microsoft Command Line Tools – CompTIA A+ 220-1002 – 1.4] (https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/)
 
 How can you list the files in the current directory using the command prompt?
 How might the “sfc” command and the “gpupdate” command help in troubleshooting on Windows?
