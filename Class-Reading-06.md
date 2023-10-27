@@ -19,6 +19,6 @@ What features are managed under the “Firewall & network protection” section 
 
 How does the concept of “security” in Windows Defender Security Center relate to your own experiences in keeping your personal belongings safe? Share some strategies you use to protect your belongings and how they might parallel the security measures used in the digital world.
 
-### ## Bookmark and Review
+### Bookmark and Review
 
 [Article - How to use Windows Event Viewer](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
